@@ -1,0 +1,14 @@
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\bin\Debug\net9.0\SentimentAnalyzer.exe
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\bin\Debug\net9.0\SentimentAnalyzer.deps.json
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\bin\Debug\net9.0\SentimentAnalyzer.runtimeconfig.json
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\bin\Debug\net9.0\SentimentAnalyzer.dll
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\bin\Debug\net9.0\SentimentAnalyzer.pdb
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.AssemblyInfoInputs.cache
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.AssemblyInfo.cs
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.csproj.CoreCompileInputs.cache
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.dll
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\refint\SentimentAnalyzer.dll
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.pdb
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\SentimentAnalyzer.genruntimeconfig.cache
+C:\Users\whoco\Project\Sentiment Analyzer\SentimentAnalyzer\obj\Debug\net9.0\ref\SentimentAnalyzer.dll

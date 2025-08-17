@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "SentimentAnalyzer/1.0.0": {
+        "runtime": {
+          "SentimentAnalyzer.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SentimentAnalyzer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
